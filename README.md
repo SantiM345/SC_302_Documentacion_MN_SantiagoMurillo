@@ -1,1 +1,4 @@
-# SC_302_Documentacion_MN_SantiagoMurillo
+# SC\_302\_Documentacion\_MN\_SantiagoMurillo
+
+Esta es mi primera practica con GitHub.
+
